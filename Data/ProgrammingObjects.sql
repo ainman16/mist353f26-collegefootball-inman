@@ -25,7 +25,7 @@ end;
 
 go
 
-create or alter procedure PROCGetAllTeamsInAConference
+create or alter procedure PROCGetAllTeamsByConference
 (
     @ConferenceName nvarchar(50) = null
 )
@@ -37,7 +37,7 @@ on C.ConferenceID=T.ConferenceID
 where conferenceName = IsNull(@ConferenceName, C.ConferenceName);
 end;
 /*
-execute PROCGetAllTeamsInAConference @ConferenceName = 'Big 12';
+execute PROCGetAllTeamsByConference @ConferenceName = 'Big 12';
 */
 
 
